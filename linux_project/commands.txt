@@ -1,0 +1,7 @@
+# My 5 favourite commands in Linux
+
+ls - lists all the files in a directory
+mkdir - creates a new directory
+cd - used to move through directories on the command line
+vi - used to open vi text editor
+rm - used to delete files

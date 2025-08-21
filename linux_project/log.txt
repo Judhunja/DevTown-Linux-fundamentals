@@ -1,0 +1,7 @@
+ # A log of my last 5 linux commands that I got using 'history' command
+
+ 1006  vim .
+ 1007  sudo npm install -g n
+ 1008  sudo n lts
+ 1009  npm run dev
+ 1010  sudo npm install -g n
